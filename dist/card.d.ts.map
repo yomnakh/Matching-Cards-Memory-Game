@@ -1,0 +1,1 @@
+{"version":3,"file":"card.d.ts","sourceRoot":"","sources":["../src/card.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,QAAQ,EAAE,MAAM,WAAW,CAAC;AAE1C,qBAAa,IAAI;IACf,IAAI,EAAE,QAAQ,CAAC;IACf,EAAE,EAAE,WAAW,CAAC;gBACJ,IAAI,EAAE,QAAQ;IAK1B,OAAO,CAAC,aAAa;IA0BrB,MAAM;IACN,OAAO;IACP,WAAW;CACZ"}

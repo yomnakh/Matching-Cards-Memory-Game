@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet prefetch" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css" />
+  <link rel="stylesheet prefetch" href="https://fonts.googleapis.com/css?family=Coda" />
+</head>
+
+<body>
+  <div class="container-fluid py-4 px-3 px-sm-0">
+
+    <div class="d-flex justify-content-evenly align-items-center mb-3 flex-wrap">
+      <h3 class="mb-0">Memory Game</h3>
+      <div class="restart" id="startBtn" title="Restart Game">
+        <i class="fa fa-repeat fs-4"></i>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <div class="progress w-50 m-auto">
+        <div id="progressBar" class="progress-bar" role="progressbar" style="width: 0%">
+          0%
+        </div>
+      </div>
+    </div>
+
+    <div id="board" class="memory-grid"></div>
+  </div>
+
+  <div id="winModal" class="modal">
+    <div class="modal-box">
+      <h1>Congratulations</h1>
+      <p>You Matched all the cards!</p>
+      <button id="playAgainBtn" class="btn-modal">Play Again</button>
+    </div>
+  </div>
+
+  <script type="module" src="./dist/script.js"></script>
+</body>
+
+</html>
